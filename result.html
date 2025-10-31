@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Stress Result</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <style>
+        .result {
+            margin-top: 30px;
+        }
+        .result h1 {
+            font-size: 40px;
+        }
+    </style>
+</head>
+<body>
+    <h2>{{ user_type.capitalize() }} Stress Level Prediction</h2>
+    <div class="result">
+        <h1 style="color: {{ stress_color }};">{{ stress_label }}</h1>
+    </div>
+    <a href="/">Back to Home</a>
+</body>
+</html>

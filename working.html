@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Working Professional Stress Detector</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <h1>Working Professional Stress Level Detector</h1>
+    <form action="/predict/working" method="post">
+        <label>Sleep (hours/day):</label><input type="number" step="0.1" name="sleep" required><br><br>
+        <label>Work Hours:</label><input type="number" step="0.1" name="work_hours" required><br><br>
+        <label>Screen Time (hours/day):</label><input type="number" step="0.1" name="screen_time" required><br><br>
+        <label>Family Time (hours/day):</label><input type="number" step="0.1" name="family_time" required><br><br>
+        <label>Physical Activity (1-10):</label><input type="number" min="1" max="10" name="physical_activity" required><br><br>
+
+        <label>Job Satisfaction (1-10):</label><input type="number" min="1" max="10" name="job_satisfaction" required><br><br>
+        <label>Commute Time (hours/day):</label><input type="number" step="0.1" name="commute_time" required><br><br>
+        <label>Work Pressure (1-10):</label><input type="number" min="1" max="10" name="work_pressure" required><br><br>
+        <label>Diet Quality (1-10):</label><input type="number" min="1" max="10" name="diet_quality" required><br><br>
+        <label>Social Support (1-10):</label><input type="number" min="1" max="10" name="social_support" required><br><br>
+
+        <button type="submit">Predict Stress Level</button>
+    </form>
+    <br>
+    <a href="/">Back to Home</a>
+</body>
+</html>
